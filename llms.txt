@@ -40,7 +40,7 @@
 - [R-Haan](https://alpha-0619.github.io/bangkok-menus/r-haan/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Resonance](https://alpha-0619.github.io/bangkok-menus/resonance/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Saawaan](https://alpha-0619.github.io/bangkok-menus/saawaan/): Bangkok; menu source restaurant published, checked 2026-11-30
-- [Samrub Samrub Thai](https://alpha-0619.github.io/bangkok-menus/samrub-samrub-thai/): Bangkok; menu source restaurant published, checked 2026-10-20
+- [Samrub Samrub Thai](https://alpha-0619.github.io/bangkok-menus/samrub-samrub-thai/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Sorn](https://alpha-0619.github.io/bangkok-menus/sorn/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Sühring](https://alpha-0619.github.io/bangkok-menus/suhring/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Supanniga Eating Room (Tha Tien)](https://alpha-0619.github.io/bangkok-menus/supanniga-eating-room-tha-tien/): Bangkok; menu source restaurant published, checked 2026-11-30

@@ -11,7 +11,6 @@
 
 - [80/20](https://alpha-0619.github.io/bangkok-menus/80-20/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Aksorn](https://alpha-0619.github.io/bangkok-menus/aksorn/): Bangkok; menu source restaurant published, checked 2026-11-30
-- [Anne-Sophie Pic at Le Normandie](https://alpha-0619.github.io/bangkok-menus/anne-sophie-pic-at-le-normandie/): Bangkok; menu source restaurant published, checked 2026-10-20
 - [Baan Huto](https://alpha-0619.github.io/bangkok-menus/baan-huto/): Bangkok; menu source on site photo, checked 2026-10-18
 - [Baan Suriyasai (Surawong)](https://alpha-0619.github.io/bangkok-menus/baan-suriyasai-surawong/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Baan Tepa](https://alpha-0619.github.io/bangkok-menus/baan-tepa/): Bangkok; menu source restaurant published, checked 2026-11-30
@@ -31,7 +30,6 @@
 - [Le Du](https://alpha-0619.github.io/bangkok-menus/le-du/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Methavalai Sorndaeng](https://alpha-0619.github.io/bangkok-menus/methavalai-sorndaeng/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Mezzaluna](https://alpha-0619.github.io/bangkok-menus/mezzaluna/): Bangkok; menu source restaurant published, checked 2026-11-30
-- [Mia](https://alpha-0619.github.io/bangkok-menus/mia/): Bangkok; menu source restaurant published, checked 2026-10-20
 - [Nahm](https://alpha-0619.github.io/bangkok-menus/nahm/): Bangkok; menu source restaurant published, checked 2026-10-20
 - [NAWA](https://alpha-0619.github.io/bangkok-menus/nawa/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Pad Thai Fai Ta Lu (Phra Nakhon)](https://alpha-0619.github.io/bangkok-menus/pad-thai-fai-ta-lu-phra-nakhon/): Bangkok; menu source restaurant published, checked 2026-11-30

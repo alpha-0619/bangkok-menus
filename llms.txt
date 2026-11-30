@@ -6,6 +6,7 @@
 
 - [menus.json](https://alpha-0619.github.io/bangkok-menus/menus.json): every dish and set-menu line with its price (THB), the menu's source URL and the date we checked it, one JSON file for all restaurants.
 - [Search](https://alpha-0619.github.io/bangkok-menus/search/?q=duck&max=120): find restaurants by dish or ingredient (French or English) and price; URL parameters q (words), city and max (highest price).
+- [Tasting menu prices compared](https://alpha-0619.github.io/bangkok-menus/tasting-menu-prices/): per-person prices of 45 tasting and set menus at 24 restaurants, cheapest first, with the bill where the menu prints its service charge and VAT.
 
 ## Restaurants
 

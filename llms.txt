@@ -6,11 +6,12 @@
 
 - [menus.json](https://alpha-0619.github.io/bangkok-menus/menus.json): every dish and set-menu line with its price (THB), the menu's source URL and the date we checked it, one JSON file for all restaurants.
 - [Search](https://alpha-0619.github.io/bangkok-menus/search/?q=duck&max=120): find restaurants by dish or ingredient (French or English) and price; URL parameters q (words), city and max (highest price).
-- [Tasting menu prices compared](https://alpha-0619.github.io/bangkok-menus/tasting-menu-prices/): per-person prices of 45 tasting and set menus at 24 restaurants, cheapest first, with the bill where the menu prints its service charge and VAT.
+- [Tasting menu prices compared](https://alpha-0619.github.io/bangkok-menus/tasting-menu-prices/): per-person prices of 65 tasting and set menus at 33 restaurants, cheapest first, with the bill where the menu prints its service charge and VAT.
 
 ## Restaurants
 
 - [80/20](https://alpha-0619.github.io/bangkok-menus/80-20/): Bangkok; menu source restaurant published, checked 2026-11-30
+- [AKKEE](https://alpha-0619.github.io/bangkok-menus/akkee/): Nonthaburi; menu source restaurant published, checked 2026-12-03
 - [Aksorn](https://alpha-0619.github.io/bangkok-menus/aksorn/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Baan Huto](https://alpha-0619.github.io/bangkok-menus/baan-huto/): Bangkok; menu source on site photo, checked 2026-10-18
 - [Baan Suriyasai (Surawong)](https://alpha-0619.github.io/bangkok-menus/baan-suriyasai-surawong/): Bangkok; menu source restaurant published, checked 2026-11-30
@@ -21,13 +22,18 @@
 - [Celadon](https://alpha-0619.github.io/bangkok-menus/celadon/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Chef's Table](https://alpha-0619.github.io/bangkok-menus/chef-s-table/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Chim by Siam Wisdom](https://alpha-0619.github.io/bangkok-menus/chim-by-siam-wisdom/): Bangkok; menu source restaurant published, checked 2026-11-30
+- [Clara](https://alpha-0619.github.io/bangkok-menus/clara/): Bangkok; menu source restaurant published, checked 2026-12-03
 - [Côte by Mauro Colagreco](https://alpha-0619.github.io/bangkok-menus/cote-by-mauro-colagreco/): Bangkok; menu source restaurant published, checked 2026-10-20
 - [Eat Me](https://alpha-0619.github.io/bangkok-menus/eat-me/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Elements, Inspired by Ciel Bleu](https://alpha-0619.github.io/bangkok-menus/elements-inspired-by-ciel-bleu/): Bangkok; menu source restaurant published, checked 2026-11-30
+- [Enoteca Italiana](https://alpha-0619.github.io/bangkok-menus/enoteca/): Bangkok; menu source restaurant published, checked 2026-12-03
 - [etcha](https://alpha-0619.github.io/bangkok-menus/etcha/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Gaa](https://alpha-0619.github.io/bangkok-menus/gaa/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Haoma](https://alpha-0619.github.io/bangkok-menus/haoma/): Bangkok; menu source restaurant published, checked 2026-11-30
+- [I-SANG](https://alpha-0619.github.io/bangkok-menus/i-sang/): Bangkok; menu source restaurant published, checked 2026-12-03
 - [IGNIV](https://alpha-0619.github.io/bangkok-menus/igniv/): Bangkok; menu source restaurant published, checked 2026-12-01
+- [Issaya Siamese Club](https://alpha-0619.github.io/bangkok-menus/issaya-siamese-club/): Bangkok; menu source restaurant published, checked 2026-12-03
+- [KHAAN](https://alpha-0619.github.io/bangkok-menus/khaan/): Bangkok; menu source restaurant published, checked 2026-12-03
 - [Khao (Ekkamai)](https://alpha-0619.github.io/bangkok-menus/khao-ekkamai/): Bangkok; menu source restaurant published, checked 2026-10-20
 - [Le Du](https://alpha-0619.github.io/bangkok-menus/le-du/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Methavalai Sorndaeng](https://alpha-0619.github.io/bangkok-menus/methavalai-sorndaeng/): Bangkok; menu source restaurant published, checked 2026-11-30
@@ -43,7 +49,9 @@
 - [Resonance](https://alpha-0619.github.io/bangkok-menus/resonance/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Saawaan](https://alpha-0619.github.io/bangkok-menus/saawaan/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Samrub Samrub Thai](https://alpha-0619.github.io/bangkok-menus/samrub-samrub-thai/): Bangkok; menu source restaurant published, checked 2026-11-30
+- [Small Dinner Club](https://alpha-0619.github.io/bangkok-menus/small-dinner-club/): Bangkok; menu source restaurant published, checked 2026-12-03
 - [Sorn](https://alpha-0619.github.io/bangkok-menus/sorn/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Sühring](https://alpha-0619.github.io/bangkok-menus/suhring/): Bangkok; menu source restaurant published, checked 2026-11-30
 - [Supanniga Eating Room (Tha Tien)](https://alpha-0619.github.io/bangkok-menus/supanniga-eating-room-tha-tien/): Bangkok; menu source restaurant published, checked 2026-11-30
+- [Sushi Ichizu](https://alpha-0619.github.io/bangkok-menus/sushi-ichizu/): Bangkok; menu source restaurant published, checked 2026-12-03
 - [Thai Niyom](https://alpha-0619.github.io/bangkok-menus/thai-niyom/): Bangkok; menu source restaurant published, checked 2026-11-30
